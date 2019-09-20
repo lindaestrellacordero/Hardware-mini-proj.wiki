@@ -1,6 +1,6 @@
 Welcome to the Hardware-mini-proj wiki!
 
-Linda Cordero and Saranch Kowarthi 
+Linda Cordero and Saranch Kothari 
 Professor Pisano
 Senior Design EC463
 September 20, 2019
